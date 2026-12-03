@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Evasion.Hebergement")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+490e92953136050cea594add73948cb005a201e5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+21f3f6f43d955c5167a8507bfa840805d4b833ce")]
 [assembly: System.Reflection.AssemblyProductAttribute("Evasion.Hebergement")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Evasion.Hebergement")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,34 +1,46 @@
 namespace Evasion.Formules;
 
-// Une classe par combinaison d'options, par héritage. Chaque nouvelle option double le nombre de
-// classes, et les calculs sont recopiés d'une classe à l'autre. À REFACTORER (partie D).
-
-// + 4 % du séjour, arrondi au centime
-public class FormuleAvecAssurance : SejourSimple
+public abstract class OptionFormule : IFormule
 {
-    public FormuleAvecAssurance(string destination, int nuits, int voyageurs, decimal prixParNuit)
-        : base(destination, nuits, voyageurs, prixParNuit) { }
+    protected readonly IFormule Formule;
 
-    public override string Description => base.Description + " + assurance";
-    public override decimal Prix() => Math.Round(base.Prix() * 1.04m, 2, MidpointRounding.AwayFromZero);
+    protected OptionFormule(IFormule formule)
+    {
+        Formule = formule ?? throw new ArgumentNullException(nameof(formule));
+    }
+
+    public int Nuits => Formule.Nuits;
+    public int Voyageurs => Formule.Voyageurs;
+    public abstract string Description { get; }
+    public abstract decimal Prix();
 }
 
-// + 40 € par voyageur
-public class FormuleAvecTransfert : SejourSimple
+public class Assurance : OptionFormule
 {
-    public FormuleAvecTransfert(string destination, int nuits, int voyageurs, decimal prixParNuit)
-        : base(destination, nuits, voyageurs, prixParNuit) { }
+    public Assurance(IFormule formule) : base(formule)
+    {
+    }
 
-    public override string Description => base.Description + " + transfert aéroport";
-    public override decimal Prix() => base.Prix() + 40m * Voyageurs;
+    public override string Description => Formule.Description + " + assurance";
+    public override decimal Prix() => Math.Round(Formule.Prix() * 1.04m, 2, MidpointRounding.AwayFromZero);
 }
 
-// L'assurance, puis le transfert : les deux calculs ci-dessus, recopiés
-public class FormuleAvecAssuranceEtTransfert : SejourSimple
+public class Transfert : OptionFormule
 {
-    public FormuleAvecAssuranceEtTransfert(string destination, int nuits, int voyageurs, decimal prixParNuit)
-        : base(destination, nuits, voyageurs, prixParNuit) { }
+    public Transfert(IFormule formule) : base(formule)
+    {
+    }
 
-    public override string Description => base.Description + " + assurance + transfert aéroport";
-    public override decimal Prix() => Math.Round(base.Prix() * 1.04m, 2, MidpointRounding.AwayFromZero) + 40m * Voyageurs;
+    public override string Description => Formule.Description + " + transfert aéroport";
+    public override decimal Prix() => Formule.Prix() + 40m * Voyageurs;
+}
+
+public class DemiPension : OptionFormule
+{
+    public DemiPension(IFormule formule) : base(formule)
+    {
+    }
+
+    public override string Description => Formule.Description + " + demi-pension";
+    public override decimal Prix() => Formule.Prix() + 22m * Nuits * Voyageurs;
 }
