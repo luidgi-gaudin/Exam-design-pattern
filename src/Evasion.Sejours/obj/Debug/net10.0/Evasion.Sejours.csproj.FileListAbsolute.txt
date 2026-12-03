@@ -9,3 +9,15 @@
 /Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/refint/Evasion.Sejours.dll
 /Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.pdb
 /Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/ref/Evasion.Sejours.dll
+/Users/luidgigaudin/Documents/Cours/design pattern Csharp/Examen/depart/src/Evasion.Sejours/bin/Debug/net10.0/Evasion.Sejours.deps.json
+/Users/luidgigaudin/Documents/Cours/design pattern Csharp/Examen/depart/src/Evasion.Sejours/bin/Debug/net10.0/Evasion.Sejours.dll
+/Users/luidgigaudin/Documents/Cours/design pattern Csharp/Examen/depart/src/Evasion.Sejours/bin/Debug/net10.0/Evasion.Sejours.pdb
+/Users/luidgigaudin/Documents/Cours/design pattern Csharp/Examen/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.GeneratedMSBuildEditorConfig.editorconfig
+/Users/luidgigaudin/Documents/Cours/design pattern Csharp/Examen/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.AssemblyInfoInputs.cache
+/Users/luidgigaudin/Documents/Cours/design pattern Csharp/Examen/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.AssemblyInfo.cs
+/Users/luidgigaudin/Documents/Cours/design pattern Csharp/Examen/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.csproj.CoreCompileInputs.cache
+/Users/luidgigaudin/Documents/Cours/design pattern Csharp/Examen/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.sourcelink.json
+/Users/luidgigaudin/Documents/Cours/design pattern Csharp/Examen/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.dll
+/Users/luidgigaudin/Documents/Cours/design pattern Csharp/Examen/depart/src/Evasion.Sejours/obj/Debug/net10.0/refint/Evasion.Sejours.dll
+/Users/luidgigaudin/Documents/Cours/design pattern Csharp/Examen/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.pdb
+/Users/luidgigaudin/Documents/Cours/design pattern Csharp/Examen/depart/src/Evasion.Sejours/obj/Debug/net10.0/ref/Evasion.Sejours.dll
